@@ -1,6 +1,15 @@
- # Ticket Management App - Vue.js Implementation
+ # HNG Ticket Management App - Vue.js Implementation
 
 A modern ticket management application built with Vue.js 3, Vue Router, and Vue Toastification.
+
+## Live Application
+🔗 **[Live Demo on Netlify]** (***https://ticketmanagentvuejs.netlify.app/***)
+🔗 **[View Source Code on GitHub]** (***https://github.com/Lolu00/Hng-ticket-management-vue.js.git***)
+
+##  Project Overview
+This project is a modern, responsive Application designed for **ticket and task management**. Built with the powerful combination of **Vue.js 3 (Composition API)** and **Vite**, it features essential functionalities including full **CRUD** (Create, Read, Update, Delete) operations and a robust, client-side **user authentication** system.
+
+It serves as a comprehensive demonstration of building a scalable and performant frontend application using modern Vue tooling.
 
 ## Features
 
@@ -12,12 +21,13 @@ A modern ticket management application built with Vue.js 3, Vue Router, and Vue 
 - Responsive design
 - Toast notifications for user feedback
 
-## Technologies Used
 
-- **Vue.js 3** - Progressive JavaScript framework
-- **Vue Router** - Official router for Vue.js
-- **Vue Toastification** - Toast notification plugin
-- **LocalStorage** - Client-side data persistence
+  ## 💻 Technologies Used
+* **Vue.js 3** - Progressive JavaScript framework (Composition API)
+* **Vite** - Next-generation frontend tooling
+* **Vue Router (v4)** - Official router for Vue.js
+* **Vue Toastification (v2)** - Toast notification plugin
+* **LocalStorage** - Client-side data persistence for user session and tickets
 
 ## Setup Instructions
 
@@ -93,14 +103,6 @@ The application uses localStorage for data persistence:
 - Safari (latest)
 - Edge (latest)
 
-## Contributing
 
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Test thoroughly
-5. Submit a pull request
 
-## License
 
-This project is licensed under the MIT License.
